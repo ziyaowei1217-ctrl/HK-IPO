@@ -1,0 +1,25 @@
+*.log
+*.csv
+.DS_Store
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+outputs/
+output/
+tmp/
+.codex_tmp_sheetcheck/
+.playwright-cli/
+.git-history-backup/
+
+# Local components that are outside the Excel-only repository scope.
+backend/
+data/
+docs/
+hkipo-tracker-frontend/
+streamlit_app.py
+tests/test_frontend_weekly_monitor_contract.py
+tests/test_hkex_documents_mvp.py

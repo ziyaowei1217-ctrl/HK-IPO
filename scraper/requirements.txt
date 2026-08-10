@@ -1,0 +1,8 @@
+pandas
+beautifulsoup4
+playwright
+openpyxl
+requests
+pdfplumber
+pypdf
+pytest
