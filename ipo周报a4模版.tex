@@ -1,0 +1,122 @@
+% !TEX program = xelatex
+\documentclass[UTF8,fontset=none,10pt,a4paper]{ctexart}
+\usepackage[a4paper,left=12mm,right=12mm,top=12mm,bottom=13.884mm,headheight=18pt,headsep=3mm,footskip=8mm]{geometry}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\usepackage[table]{xcolor}
+\usepackage{tabularx,array,enumitem,setspace,titlesec,fancyhdr,hyperref,tcolorbox,colortbl,multicol}
+
+\IfFontExistsTF{Arial Unicode MS}{\setmainfont{Arial Unicode MS}}{\IfFontExistsTF{Arimo}{\setmainfont{Arimo}}{\setmainfont{Noto Sans}}}
+\IfFontExistsTF{Arial Unicode MS}{\setsansfont{Arial Unicode MS}}{\IfFontExistsTF{Arimo}{\setsansfont{Arimo}}{\setsansfont{Noto Sans}}}
+\IfFontExistsTF{Songti SC}{\setCJKmainfont{Songti SC}}{\setCJKmainfont{Noto Serif CJK SC}}
+\setCJKsansfont{Heiti SC}
+\IfFontExistsTF{Arial}{\newfontfamily\TitleArial{Arial}}{\IfFontExistsTF{Arimo}{\newfontfamily\TitleArial{Arimo}}{\newfontfamily\TitleArial{Noto Sans}}}
+\newCJKfontfamily\TitleSong{Songti SC}
+\setstretch{1.15}
+
+\definecolor{CaitongBlue}{HTML}{003366}
+\definecolor{CaitongGold}{HTML}{B8962E}
+\definecolor{CaitongLine}{HTML}{D7DCE2}
+\definecolor{Muted}{HTML}{7A7F87}
+\definecolor{SoftGray}{HTML}{F7F8FA}
+\definecolor{TableLine}{HTML}{CFCFCF}
+\arrayrulecolor{TableLine}
+\hypersetup{colorlinks=true,linkcolor=CaitongBlue,urlcolor=CaitongBlue}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\scriptsize\textcolor{CaitongBlue}{\textbf{CAITONG SEC} \; 港股 IPO Weekly Monitor \; | 2026/08/03--2026/08/09}}
+\rhead{\scriptsize\textcolor{Muted}{机密 | 仅供机构客户}}
+\lfoot{\scriptsize\textcolor{Muted}{\copyright\ 2026 CAITONG SEC. 保留所有权利。本文件受保密条款约束。}}
+\rfoot{\scriptsize\textcolor{Muted}{第 \thepage\ 页}}
+\renewcommand{\headrulewidth}{0.45pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{CaitongBlue}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrulewidth}{0.45pt}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{CaitongGold}\leaders\hrule height \footrulewidth\hfill}}
+
+\renewcommand{\thesection}{\chinese{section}}
+\titleformat{\section}{\large\sffamily\bfseries\color{CaitongBlue}}{\thesection、}{0pt}{}[\vspace{-1.8mm}\textcolor{CaitongBlue}{\titlerule[0.8pt]}]
+\titlespacing*{\section}{0pt}{3.0mm}{1.5mm}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\wordtabletitle}[1]{\vspace{1.2mm}{\fontsize{10pt}{11pt}\selectfont\bfseries\textcolor{CaitongGold}{#1}}\par\vspace{0.7mm}}
+\newcommand{\cthead}[1]{\textcolor{white}{\bfseries #1}}
+\tcbset{colback=SoftGray,colframe=CaitongLine,arc=0.7mm,boxrule=0.45pt,left=2.5mm,right=2.5mm,top=1.2mm,bottom=1.2mm}
+\newtcolorbox{summarybox}[1]{colback=SoftGray,colframe=CaitongLine,title=\textbf{#1},colbacktitle=CaitongBlue,coltitle=white,fonttitle=\bfseries,boxrule=0.45pt}
+
+\newcommand{\makectcover}[3]{%
+  \thispagestyle{fancy}\vspace*{2mm}\begingroup
+  \setlength{\tabcolsep}{4mm}\renewcommand{\arraystretch}{1}\noindent
+  \begin{tabularx}{\linewidth}{@{}X@{}}
+  \rowcolor{CaitongBlue}
+  \parbox[c][9.31mm][c]{\dimexpr\linewidth-8pt\relax}{\hspace{4mm}{\TitleArial\fontsize{22pt}{26pt}\selectfont\bfseries\textcolor{white}{#1}}\hspace{6mm}{\TitleArial\fontsize{22pt}{26pt}\selectfont\bfseries\textcolor{CaitongGold}{|}}\hspace{6mm}{\TitleSong\fontsize{20pt}{24pt}\selectfont\textcolor{white}{#2}}}\\
+  \rowcolor{CaitongGold}
+  \parbox[c][4.11mm][c]{\dimexpr\linewidth-8pt\relax}{\hspace{4mm}{\TitleArial\fontsize{8.5pt}{10.5pt}\selectfont\textcolor{white}{#3}}}\\
+  \end{tabularx}\endgroup\par
+  \vspace{1.2mm}{\footnotesize\textcolor{Muted}{本报告仅供机构客户参考，不构成投资建议。过往业绩不代表未来表现。}}\par
+  \vspace{0.8mm}{\color{CaitongGold}\rule{\linewidth}{0.65pt}}\par\vspace{0.8mm}
+}
+\newenvironment{ctdisclosure}{\par\vspace{1.5mm}{\color{Muted}\rule{\linewidth}{0.45pt}}\par\vspace{0.8mm}{\footnotesize\bfseries\textcolor{Muted}{Important Disclosure}}\par\vspace{0.5mm}\begingroup\fontsize{5.6pt}{6.5pt}\selectfont\color{Muted}\setlength{\columnsep}{7mm}\begin{multicols}{2}}{\end{multicols}\endgroup}
+
+\begin{document}
+\makectcover{CAITONG SEC}{港股 IPO Weekly Monitor}{HK IPO Weekly Monitor \; | \; 2026年8月3日至2026年8月9日 \; | \; 数据窗口：上市日/递表日/PHIP日期}
+
+\section{New Listings：上周上市}
+\wordtabletitle{正式挂牌公司明细}
+{\fontsize{6.05pt}{6.9pt}\selectfont
+\setlength{\tabcolsep}{1.45pt}\renewcommand{\arraystretch}{1.08}
+\begin{tabularx}{\linewidth}{|P{28mm}|P{13mm}|P{16mm}|P{18mm}|P{18mm}|P{20mm}|Y|}
+\hline
+\rowcolor{CaitongBlue}
+\cthead{公司} & \cthead{代码} & \cthead{上市日} & \cthead{发行价} & \cthead{首日收盘} & \cthead{首日涨跌幅} & \cthead{保荐人}\\\hline
+拿森智能科技（浙江） & 02261.HK & 2026/08/07 & HK\$10.42 & HK\$17.10 & +64.11\% & 海通国际资本有限公司；中银国际亚洲有限公司\\\hline
+\end{tabularx}}
+
+\begin{summarybox}{上市表现摘要}
+{\fontsize{7.2pt}{8.4pt}\selectfont
+拿森智能科技（浙江）于报告期内完成挂牌，首日收盘较发行价上涨约64.11\%。按港交所新上市公司报告口径，公司全球发售集资额约为HK\$60.0百万元，上市市值约HK\$6.20十亿元。}
+\end{summarybox}
+
+\section{新递表（Initial Filings）}
+\wordtabletitle{首次递表公司明细}
+{\fontsize{5.35pt}{6.05pt}\selectfont
+\setlength{\tabcolsep}{1.2pt}\renewcommand{\arraystretch}{1.02}
+\begin{tabularx}{\linewidth}{|P{24mm}|P{15mm}|P{20mm}|Y|Y|P{37mm}|}
+\hline
+\rowcolor{CaitongBlue}
+\cthead{公司} & \cthead{递表日} & \cthead{上市路径} & \cthead{核心业务} & \cthead{关键风险} & \cthead{保荐人}\\\hline
+勤浩医药（苏州） & 2026/08/07 & Chapter 18A & 临床阶段生物医药公司，围绕RAS信号通路及合成致死机制开发肿瘤靶向药，核心产品为SHP2抑制剂GH21。 & 临床及审批不确定性、核心管线商业化、持续亏损及融资需求、知识产权与联合疗法依赖。 & 华泰金融控股（香港）有限公司\\\hline
+浙江浙能迈领绿航科技 & 2026/08/07 & 主板 & 全球绿色船舶设备与系统提供商，覆盖设备设计制造、船舶升级改造、安装调试及技术支持。 & 航运资本开支及环保政策变化、客户及项目集中、项目交付与回款、原材料供应及国际经营。 & 中信证券（香港）有限公司；招银国际融资有限公司\\\hline
+四川百利天恒药业 & 2026/08/06 & A+H / Chapter 18A & 综合性生物制药集团，布局HIRE-ADC、SEBA、GNC及HIRE-ARC平台；核心产品为宜泽康及T-Bren。 & 候选药物研发及商业化、行业竞争、已上市产品销售及集采降价、持续研发投入与盈利波动。 & 中信证券（香港）有限公司；富瑞金融集团香港有限公司；中国国际金融香港证券有限公司；德意志证券亚洲有限公司\\\hline
+杭州云动智能汽车技术 & 2026/08/04 & 主板 & 车载智能网联解决方案供应商，产品包括T-Box、紧急呼叫终端、中央网关及数字钥匙。 & 行业竞争、客户集中、汽车需求波动、供应链中断、交付压力及技术快速迭代。 & 中国国际金融香港证券有限公司\\\hline
+深圳市远信储能技术 & 2026/08/09 & 主板 & 集成储能系统解决方案供应商，覆盖大型及工商业储能硬件、软件平台、运维及电力委托交易服务。 & 储能需求及竞争、项目非经常性、客户和供应商集中、季节性、单一大型项目及原材料价格风险。 & 招银国际融资有限公司\\\hline
+\end{tabularx}}
+
+\section{聆讯通过（PHIP / Hearing Passed）}
+\wordtabletitle{PHIP 公司明细}
+{\fontsize{5.45pt}{6.15pt}\selectfont
+\setlength{\tabcolsep}{1.2pt}\renewcommand{\arraystretch}{1.02}
+\begin{tabularx}{\linewidth}{|P{25mm}|P{15mm}|P{21mm}|Y|Y|P{43mm}|}
+\hline
+\rowcolor{CaitongBlue}
+\cthead{公司} & \cthead{PHIP日期} & \cthead{上市路径} & \cthead{核心业务} & \cthead{关键风险} & \cthead{整体协调人}\\\hline
+北京君正集成电路 & 2026/08/09 & A+H / 主板 & “存储+计算+模拟”芯片提供商，产品应用于汽车电子、工业医疗、AIoT及智能安防。 & 半导体周期与价格、下游需求、产品迭代、客户集中、经销渠道及供应链风险。 & 国泰君安证券（香港）有限公司；华泰金融控股（香港）有限公司；平安证券（香港）有限公司\\\hline
+\end{tabularx}}
+
+\section{本周预计上市 / IPO Calendar}
+\begin{summarybox}{2026年8月10日至2026年8月14日上市日历}
+{\fontsize{7.2pt}{8.4pt}\selectfont\textbf{截至2026年8月9日，港交所主板及GEM新上市资料中暂无已公告拟于本周挂牌的股权IPO。} 后续如有公司刊发招股章程、配发结果或更新上市时间表，应以港交所最新公告为准。}
+\end{summarybox}
+
+\begin{ctdisclosure}
+本报告覆盖周期为\textbf{2026年8月3日至2026年8月9日}。IPO信息按上市日、首次递表日及PHIP披露日分别统计；下一周预计上市窗口为2026年8月10日至8月14日，核对日为2026年8月9日。
+
+本报告数据来自港交所申请版本、整体协调人公告、新上市公司报告及新上市资料页面。公司业务、风险与保荐人资料按相关申请版本或招股文件摘要整理；金额及首日表现按港交所披露口径列示。
+
+\columnbreak
+本报告仅供机构客户参考，不构成投资建议、证券招揽或交易指令。申请版本为草拟文件，资料可能发生重大变动。投资者应自行核实原始招股文件、聆讯后资料集、配发结果公告及交易所最新公告，并根据自身风险承受能力作出判断。未经书面许可，不得转载或分发。
+\end{ctdisclosure}
+\end{document}
